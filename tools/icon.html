@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- 임시 아이콘 원본(로고 나오기 전). ?shape=round 둥근 모서리(파비콘), ?shape=square 꽉 찬 사각(애플 홈 화면 아이콘) -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 100vw; height: 100vh; background: transparent; overflow: hidden; }
+  .icon {
+    width: 100vw; height: 100vh;
+    display: grid; place-items: center;
+    background: #2E5E5A; color: #FFFEFA;
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    font-weight: 800; font-size: 64vw; line-height: 1;
+  }
+  .round { border-radius: 22%; }
+  .icon span { transform: translateY(-2%); }
+</style>
+</head>
+<body>
+  <div class="icon" id="icon"><span>제</span></div>
+  <script>
+    if (new URLSearchParams(location.search).get('shape') === 'round') document.getElementById('icon').classList.add('round');
+  </script>
+</body>
+</html>

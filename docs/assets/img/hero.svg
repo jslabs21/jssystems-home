@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" fill="none">
+  <!-- 직접 그린 그림(제이에스시스템즈 소유). 관리 화면 + 휴대폰 + 톱니(유지관리) -->
+  <path d="M70 210c0-95 80-170 190-170s200 60 200 160-70 170-200 170S70 305 70 210z" fill="#E9E3D3"/>
+
+  <!-- 모니터 -->
+  <rect x="90" y="80" width="300" height="200" rx="14" fill="#FFFEFA" stroke="#303438" stroke-width="3"/>
+  <path d="M90 110h300" stroke="#303438" stroke-width="3"/>
+  <circle cx="110" cy="95" r="5" fill="#D98E5F"/>
+  <circle cx="126" cy="95" r="5" fill="#E2C46B"/>
+  <circle cx="142" cy="95" r="5" fill="#A9C4BC"/>
+  <rect x="106" y="126" width="60" height="138" rx="8" fill="#F4F1E9"/>
+  <rect x="116" y="138" width="40" height="8" rx="4" fill="#2E5E5A"/>
+  <rect x="116" y="156" width="32" height="6" rx="3" fill="#C9C6BD"/>
+  <rect x="116" y="170" width="36" height="6" rx="3" fill="#C9C6BD"/>
+  <rect x="116" y="184" width="28" height="6" rx="3" fill="#C9C6BD"/>
+  <rect x="116" y="198" width="34" height="6" rx="3" fill="#C9C6BD"/>
+  <rect x="180" y="126" width="194" height="80" rx="8" fill="#F4F1E9"/>
+  <path d="M194 188l30-24 26 14 34-30 30 18 38-28" stroke="#2E5E5A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="180" y="216" width="92" height="48" rx="8" fill="#A9C4BC"/>
+  <rect x="192" y="230" width="40" height="7" rx="3.5" fill="#FFFEFA"/>
+  <rect x="192" y="244" width="60" height="7" rx="3.5" fill="#FFFEFA" opacity=".75"/>
+  <rect x="282" y="216" width="92" height="48" rx="8" fill="#F4F1E9"/>
+  <rect x="294" y="230" width="44" height="7" rx="3.5" fill="#C9C6BD"/>
+  <rect x="294" y="244" width="64" height="7" rx="3.5" fill="#C9C6BD"/>
+  <path d="M210 280h60l8 34h-76z" fill="#E9E3D3" stroke="#303438" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M180 316h120" stroke="#303438" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 확인 표시 -->
+  <circle cx="422" cy="98" r="22" fill="#2E5E5A" stroke="#303438" stroke-width="3"/>
+  <path d="M411 98l7 7 14-15" stroke="#FFFEFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 휴대폰 -->
+  <rect x="370" y="150" width="96" height="176" rx="16" fill="#FFFEFA" stroke="#303438" stroke-width="3"/>
+  <rect x="400" y="161" width="36" height="6" rx="3" fill="#303438"/>
+  <rect x="382" y="178" width="72" height="44" rx="8" fill="#2E5E5A"/>
+  <rect x="390" y="188" width="34" height="6" rx="3" fill="#FFFEFA"/>
+  <rect x="390" y="200" width="22" height="5" rx="2.5" fill="#A9C4BC"/>
+  <rect x="382" y="232" width="72" height="9" rx="4.5" fill="#C9C6BD"/>
+  <rect x="382" y="249" width="56" height="9" rx="4.5" fill="#C9C6BD"/>
+  <rect x="382" y="280" width="72" height="30" rx="8" fill="#D98E5F"/>
+
+  <!-- 톱니 -->
+  <circle cx="80" cy="300" r="26" stroke="#303438" stroke-width="10" stroke-dasharray="8.34 8"/>
+  <circle cx="80" cy="300" r="21" fill="#E2C46B" stroke="#303438" stroke-width="3"/>
+  <circle cx="80" cy="300" r="7" fill="#FFFEFA" stroke="#303438" stroke-width="3"/>
+  <path d="M108 300h44" stroke="#303438" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 8"/>
+
+  <!-- 장식 -->
+  <path d="M470 60l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#E2C46B"/>
+  <circle cx="58" cy="132" r="6" fill="#A9C4BC"/>
+  <rect x="470" y="244" width="12" height="12" rx="3" fill="#D98E5F" transform="rotate(18 476 250)"/>
+</svg>

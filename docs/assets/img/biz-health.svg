@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <!-- 직접 그린 그림(제이에스시스템즈 소유). 검진표 + 심장 박동 -->
+  <ellipse cx="120" cy="88" rx="92" ry="62" fill="#E9E3D3"/>
+
+  <rect x="64" y="34" width="92" height="110" rx="10" fill="#FFFEFA" stroke="#303438" stroke-width="3"/>
+  <rect x="92" y="26" width="36" height="16" rx="5" fill="#2E5E5A" stroke="#303438" stroke-width="3"/>
+
+  <rect x="78" y="56" width="12" height="12" rx="3" stroke="#303438" stroke-width="2.5"/>
+  <path d="M80.5 62l2.5 2.5 5-5" stroke="#2E5E5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="98" y="59" width="44" height="6" rx="3" fill="#C9C6BD"/>
+  <rect x="78" y="78" width="12" height="12" rx="3" stroke="#303438" stroke-width="2.5"/>
+  <path d="M80.5 84l2.5 2.5 5-5" stroke="#2E5E5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="98" y="81" width="36" height="6" rx="3" fill="#C9C6BD"/>
+  <rect x="78" y="100" width="12" height="12" rx="3" stroke="#303438" stroke-width="2.5"/>
+  <rect x="98" y="103" width="30" height="6" rx="3" fill="#C9C6BD"/>
+  <rect x="78" y="122" width="12" height="12" rx="3" stroke="#303438" stroke-width="2.5"/>
+  <rect x="98" y="125" width="24" height="6" rx="3" fill="#C9C6BD"/>
+
+  <path d="M174 132c-18-12-28-22-28-34 0-8 6-14 14-14 6 0 10 3 14 8 4-5 8-8 14-8 8 0 14 6 14 14 0 12-10 22-28 34z" fill="#D98E5F" stroke="#303438" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M152 104h9l5-10 7 20 6-14 4 4h11" stroke="#FFFEFA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M42 54v12M36 60h12" stroke="#A9C4BC" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M200 38v10M195 43h10" stroke="#E2C46B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="40" cy="116" r="4" fill="#E2C46B"/>
+</svg>
